@@ -33,7 +33,7 @@ idna==3.20  # requests
 certifi==2026.11.20  # requests, sentry-sdk
 requests==2.34.0
 logilab-common==2.1.0
-astroid==4.3.0
+astroid==4.4.1
 pylint==4.1.1
 six==1.17.0
 ipaddress==1.0.23  # faker
